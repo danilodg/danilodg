@@ -1,8 +1,8 @@
-# 👩🏻‍💻 Danilo Gomes
+# 👩🏻‍💻 Danilo Pontes
 
 **`Full Stack Developer`**
 
-Hello! My name is Danilo Gomes, I’m 22 years old and I’m from Pará, Brazil. Since childhood, I’ve been passionate about technology, inspired by my father who introduced me to this world. I studied Full Stack Development at Trybe. I also have IT courses and I’m currently studying Computer Networks at EETEPA Vilhena Alves.
+Hello! My name is Danilo Gomes, I’m 22 years old and I’m from Pará, Brazil. Since childhood, I’ve been passionate about technology, inspired by my father who introduced me to this world. I studied Full Stack Development at Trybe. IP also have IT courses and I’m currently studying Computer Networks at EETEPA Vilhena Alves.
 
 <p align="left">
     <a href="https://github.com/danilodg?tab=repositories&sort=stargazers">
