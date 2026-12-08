@@ -1,162 +1,41 @@
-# 👩🏻‍💻 Danilo Pontes
+# Danilo Pontes
 
-**`Full Stack Developer`**
+**Full Stack Developer** from Pará, Brazil. I build web products with React and TypeScript on the front end and Node.js / Python on the back end, with a focus on clean interfaces, organized code and responsive layouts.
 
-Hello! My name is Danilo Pontes, I’m 22 years old and I’m from Pará, Brazil. Since childhood, I’ve been passionate about technology, inspired by my father who introduced me to this world. I studied Full Stack Development at Trybe. IP also have IT courses and I’m currently studying Computer Networks at EETEPA Vilhena Alves.
+> **PT-BR:** Desenvolvedor Full Stack do Pará. Crio produtos web, landing pages e dashboards com React, TypeScript e Node.js.
 
-<p align="left">
-    <a href="https://github.com/danilodg?tab=repositories&sort=stargazers">
-        <img
-            alt="Total stars"
-            title="Total GitHub stars"
-            src="https://custom-icon-badges.demolab.com/github/stars/danilodg?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=stars"
-        />
-    </a>
-    <a href="https://github.com/danilodg?tab=followers">
-        <img
-            alt="Followers"
-            title="Follow me on GitHub"
-            src="https://custom-icon-badges.demolab.com/github/followers/danilodg?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=followers&logoColor=white"
-        />
-    </a>
+<p>
+  <a href="https://danilodg.github.io/?lang=pt"><img src="https://img.shields.io/badge/Portfolio-danilodg.github.io-0f172a?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://wa.me/5591984710999"><img src="https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="https://www.linkedin.com/in/danilogomesdg"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
----
+## Featured projects
 
-### 🤖 Languages and Technologies
+| Project | What it is | Links |
+|---|---|---|
+| **Auralith UI** | React + TypeScript component library styled with Tailwind CSS v4: forms, overlays, navigation, tables, toasts and more. Published on npm. | [Docs](https://danilodg.github.io/auralith-ui/?lang=pt) · [npm](https://www.npmjs.com/package/auralith-ui) · [Code](https://github.com/danilodg/auralith-ui) |
+| **Auralith Stack** | `create-auralith-app` CLI that scaffolds landing or dashboard projects with Auralith UI already wired in. | [npm](https://www.npmjs.com/package/create-auralith-app) · [Code](https://github.com/danilodg/auralith-stack) |
+| **DevTech Landing** | Bilingual landing page for a software and IT support business, with a Supabase-backed contact form. | [Live](https://danilodg.github.io/devtech-landing/) · [Code](https://github.com/danilodg/devtech-landing) |
+| **Landing Pages Templates** | Step-by-step landing page builder with business presets, visual styles, image upload and live preview. | [Code](https://github.com/danilodg/landing-pages-templates) |
+| **Modern Login Showcase** | Login and password recovery UI with light/dark themes and PT/EN switch. | [Code](https://github.com/danilodg/modern-login-showcase) |
 
-<img
-    align="left"
-    alt="HTML"
-    title="HTML"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
-/>
-<img
-    align="left"
-    alt="CSS"
-    title="CSS"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
-/>
-<img
-    align="left"
-    alt="JavaScript"
-    title="JavaScript"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
-/>
-<img
-    align="left"
-    alt="TypeScript"
-    title="TypeScript"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg"
-/>
-<img
-    align="left"
-    alt="React"
-    title="React"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
-/>
-<img
-    align="left"
-    alt="Redux"
-    title="Redux"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redux/redux-original.svg"
-/>
-<img
-    align="left"
-    alt="Bootstrap"
-    title="Bootstrap"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg"
-/>
-<img
-    align="left"
-    alt="C#"
-    title="C#"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"
-/>
-<img
-    align="left"
-    alt="Jest"
-    title="Jest"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jest/jest-plain.svg"
-/>
-<img
-    align="left"
-    alt="MySql"
-    title="MySql"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
-/>
-<img
-    align="left"
-    alt="Railway"
-    title="Railway"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/railway/railway-original.svg"
-/>
-<img
-    align="left"
-    alt="Nodejs"
-    title="Nodejs"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg"
-/>
-<img
-    align="left"
-    alt="Git"
-    title="Git"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
-/>
-<img
-    align="left"
-    alt="Python"
-    title="Python"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
-/>
+Try the CLI:
 
-<br/>
-<br/>
+```bash
+npx create-auralith-app my-app --template landing
+```
 
-### 📊 Stats
-<table>
-  <tr>
-    <td style="border: none;">
-      <img
-        alt="GitHub Stats"
-        height="200"
-        src="https://github-readme-stats.vercel.app/api?username=danilodg&show_icons=true&theme=tokyonight&include_all_commits=true&locale=en"
-      />
-    </td>
-    <td style="border: none;">
-      <img
-        alt="Top Languages"
-        height="200"
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=danilodg&theme=radical&layout=compact&langs_count=7"
-      />
-    </td>
-  </tr>
-</table>
+## Tech stack
+
+- **Front end:** React, TypeScript, JavaScript, Vite, Tailwind CSS, Material UI, HTML, CSS
+- **Back end:** Node.js, Express, Python, C#
+- **Data:** PostgreSQL, MySQL, Supabase
+- **Tooling:** Git, GitHub Actions, GitHub Pages, Vercel, Jest
+
+## Background
+
+- Full Stack Web Development program at Trybe
+- Computer Networks studies at EETEPA Vilhena Alves
+
+Open to freelance projects and new opportunities. The fastest way to reach me is [WhatsApp](https://wa.me/5591984710999) or the [portfolio](https://danilodg.github.io/?lang=pt).
