@@ -2,7 +2,7 @@
 
 **Full Stack Developer** from Pará, Brazil. I build web products with React and TypeScript on the front end and Node.js / Python on the back end, with a focus on clean interfaces, organized code and responsive layouts.
 
-> **PT-BR:** Desenvolvedor Full Stack do Pará. Crio produtos web, landing pages e dashboards com React, TypeScript e Node.js.
+> **PT-BR:** Desenvolvedor Full Stack do Pará. Trabalho no Grupo FRZ (zTeams e zSales) com React, React Native/Expo e Python/Django.
 
 <p>
   <a href="https://danilodg.github.io/?lang=pt"><img src="https://img.shields.io/badge/Portfolio-danilodg.github.io-0f172a?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
@@ -10,7 +10,14 @@
   <a href="https://www.linkedin.com/in/danilogomesdg"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
-## Featured projects
+## Experience
+
+**Full Stack Developer · Grupo FRZ**
+
+- **zTeams:** back end (Python, Django, Django REST Framework, PostgreSQL), web front end (React, TypeScript) and mobile app (React Native, Expo).
+- **zSales CRM:** mobile app (React Native, Expo).
+
+## Featured projects (open source)
 
 | Project | What it is | Links |
 |---|---|---|
@@ -29,9 +36,10 @@ npx create-auralith-app my-app --template landing
 ## Tech stack
 
 - **Front end:** React, TypeScript, JavaScript, Vite, Tailwind CSS, Material UI, HTML, CSS
-- **Back end:** Node.js, Express, Python, C#
-- **Data:** PostgreSQL, MySQL, Supabase
-- **Tooling:** Git, GitHub Actions, GitHub Pages, Vercel, Jest
+- **Mobile:** React Native, Expo, EAS
+- **Back end:** Python, Django, Django REST Framework, Node.js, Express
+- **Data:** PostgreSQL, Redis, Supabase, MySQL
+- **Tooling:** Git, Docker, GitHub Actions, Sentry, Vitest, Jest, Playwright, Pytest
 
 ## Background
 
