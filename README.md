@@ -17,6 +17,13 @@
 - **zTeams:** back end (Python, Django, Django REST Framework, PostgreSQL), web front end (React, TypeScript) and mobile app (React Native, Expo).
 - **zSales CRM:** mobile app (React Native, Expo).
 
+## Products
+
+| Product | What it does | Status |
+|---|---|---|
+| **[ShellNod](https://danilodg.github.io/shellnod/)** | Brings Claude Code, Codex and OpenCode together. When Claude Code or Codex asks something, a card pops up and you answer right there, or from your phone. Windows and Linux, with an Android app. | Coming soon |
+| **[Contado](https://danilodg.github.io/contado-app/)** | Personal finance app that shows how much is left this month. On Android, it turns bank notifications into entries you confirm with one tap. No account, no cloud. | Free on Android and in the browser |
+
 ## Featured projects (open source)
 
 | Project | What it is | Links |
