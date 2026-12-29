@@ -31,7 +31,6 @@
 | **Auralith UI** | React + TypeScript component library styled with Tailwind CSS v4: forms, overlays, navigation, tables, toasts and more. Published on npm. | [Docs](https://danilodg.github.io/auralith-ui/?lang=pt) · [npm](https://www.npmjs.com/package/auralith-ui) · [Code](https://github.com/danilodg/auralith-ui) |
 | **Auralith Stack** | `create-auralith-app` CLI that scaffolds landing or dashboard projects with Auralith UI already wired in. | [npm](https://www.npmjs.com/package/create-auralith-app) · [Code](https://github.com/danilodg/auralith-stack) |
 | **DevTech Landing** | Bilingual landing page for a software and IT support business, with a Supabase-backed contact form. | [Live](https://danilodg.github.io/devtech-landing/) · [Code](https://github.com/danilodg/devtech-landing) |
-| **Landing Pages Templates** | Step-by-step landing page builder with business presets, visual styles, image upload and live preview. | [Code](https://github.com/danilodg/landing-pages-templates) |
 | **Modern Login Showcase** | Login and password recovery UI with light/dark themes and PT/EN switch. | [Code](https://github.com/danilodg/modern-login-showcase) |
 
 Try the CLI:
