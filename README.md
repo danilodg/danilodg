@@ -12,10 +12,10 @@
 
 ## Experience
 
-**Full Stack Developer · Grupo FRZ**
+**Full Stack Developer · [Grupo FRZ](https://frzgroup.com.br/)**
 
-- **zTeams:** back end (Python, Django, Django REST Framework, PostgreSQL), web front end (React, TypeScript) and mobile app (React Native, Expo).
-- **zSales CRM:** mobile app (React Native, Expo).
+- **[zTeams](https://zteams.com.br/):** back end (Python, Django, Django REST Framework, PostgreSQL), web front end (React, TypeScript) and mobile app (React Native, Expo). [App Store](https://apps.apple.com/br/app/zteams/id6822336415) · [Google Play](https://play.google.com/store/apps/details?id=br.com.zteams.app)
+- **[zSales CRM](https://zsales.com.br/):** mobile app (React Native, Expo). [App Store](https://apps.apple.com/br/app/zsales/id6822338190) · [Google Play](https://play.google.com/store/apps/details?id=br.com.zsales.app)
 
 ## Products
 
