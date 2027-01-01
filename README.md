@@ -1,55 +1,59 @@
-# Danilo Pontes
-
-**Full Stack Developer** from Pará, Brazil. I build web products with React and TypeScript on the front end and Node.js / Python on the back end, with a focus on clean interfaces, organized code and responsive layouts.
-
-> **PT-BR:** Desenvolvedor Full Stack do Pará. Trabalho no Grupo FRZ (zTeams e zSales) com React, React Native/Expo e Python/Django.
-
 <p>
-  <a href="https://danilodg.github.io/?lang=pt"><img src="https://img.shields.io/badge/Portfolio-danilodg.github.io-0f172a?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://wa.me/5591984710999"><img src="https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-  <a href="https://www.linkedin.com/in/danilogomesdg"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/banner-phone-pt.png">
+    <img src="assets/banner-name-pt.png" width="100%" alt="Danilo Pontes, Desenvolvedor full stack. Produtos: ShellNod, Auralith e Contado. Tecnologias: React, TypeScript, Node.js, Python, Django, PostgreSQL, Expo e Docker.">
+  </picture>
 </p>
 
-## Experience
+Faço a tela que a pessoa usa, o servidor por trás dela e o aplicativo no celular. Moro em Belém, Pará, e trabalho no [Grupo FRZ](https://frzgroup.com.br/).
 
-**Full Stack Developer · [Grupo FRZ](https://frzgroup.com.br/)**
+[Portfólio](https://danilodg.github.io/?lang=pt) · [LinkedIn](https://www.linkedin.com/in/danilogomesdg) · [WhatsApp](https://wa.me/5591984710999) · [English](README.en.md)
 
-- **[zTeams](https://zteams.com.br/):** back end (Python, Django, Django REST Framework, PostgreSQL), web front end (React, TypeScript) and mobile app (React Native, Expo). [App Store](https://apps.apple.com/br/app/zteams/id6822336415) · [Google Play](https://play.google.com/store/apps/details?id=br.com.zteams.app)
-- **[zSales CRM](https://zsales.com.br/):** mobile app (React Native, Expo). [App Store](https://apps.apple.com/br/app/zsales/id6822338190) · [Google Play](https://play.google.com/store/apps/details?id=br.com.zsales.app)
+## O que estou criando
 
-## Products
+<p><a href="https://danilodg.github.io/shellnod/"><img src="assets/shellnod.jpg" width="100%" alt="ShellNod no computador: um cartão mostra a pergunta do Claude Code, com três respostas para escolher"></a></p>
 
-| Product | What it does | Status |
-|---|---|---|
-| **[ShellNod](https://danilodg.github.io/shellnod/)** | Brings Claude Code, Codex and OpenCode together. When Claude Code or Codex asks something, a card pops up and you answer right there, or from your phone. Windows and Linux, with an Android app. | Coming soon |
-| **[Contado](https://danilodg.github.io/contado-app/)** | Personal finance app that shows how much is left this month. On Android, it turns bank notifications into entries you confirm with one tap. No account, no cloud. | Free on Android and in the browser |
+### [ShellNod](https://danilodg.github.io/shellnod/) · em breve
 
-## Featured projects (open source)
+Reúne Claude Code, Codex e OpenCode. Quando o Claude Code ou o Codex pergunta, um cartão abre na tela e você responde ali. O primeiro lançamento é para computador (Windows e Linux). Celular em breve.
 
-| Project | What it is | Links |
-|---|---|---|
-| **Auralith UI** | React + TypeScript component library styled with Tailwind CSS v4: forms, overlays, navigation, tables, toasts and more. Published on npm. | [Docs](https://danilodg.github.io/auralith-ui/?lang=pt) · [npm](https://www.npmjs.com/package/auralith-ui) · [Code](https://github.com/danilodg/auralith-ui) |
-| **Auralith Stack** | `create-auralith-app` CLI that scaffolds landing or dashboard projects with Auralith UI already wired in. | [npm](https://www.npmjs.com/package/create-auralith-app) · [Code](https://github.com/danilodg/auralith-stack) |
-| **DevTech Landing** | Bilingual landing page for a software and IT support business, with a Supabase-backed contact form. | [Live](https://danilodg.github.io/devtech-landing/) · [Code](https://github.com/danilodg/devtech-landing) |
-| **Modern Login Showcase** | Login and password recovery UI with light/dark themes and PT/EN switch. | [Code](https://github.com/danilodg/modern-login-showcase) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://danilodg.github.io/contado-app/"><img src="assets/contado.jpg" width="100%" alt="Contado no computador e no celular, com o resumo do mês"></a>
+      <h3><a href="https://danilodg.github.io/contado-app/">Contado</a> · grátis</h3>
+      Mostra quanto sobrou no mês. No Android, o aviso do banco vira lançamento com um toque. Sem conta e sem nuvem.
+      <br><br>
+      <a href="https://danilodg.github.io/contado-app/">Baixar para Android ou abrir no navegador</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://danilodg.github.io/auralith-ui/?lang=pt"><img src="assets/auralith-ui.jpg" width="100%" alt="Auralith UI, componentes React com temas claro e escuro"></a>
+      <h3><a href="https://github.com/danilodg/auralith-ui">Auralith UI</a> · código aberto</h3>
+      Componentes React e TypeScript com Tailwind CSS: formulários, menus, tabelas e avisos.
+      <br><br>
+      <a href="https://danilodg.github.io/auralith-ui/?lang=pt">Documentação</a> · <a href="https://www.npmjs.com/package/auralith-ui">npm</a>
+    </td>
+  </tr>
+</table>
 
-Try the CLI:
+Para começar um projeto com o Auralith UI já pronto, use o [Auralith Stack](https://github.com/danilodg/auralith-stack):
 
 ```bash
 npx create-auralith-app my-app --template landing
 ```
 
-## Tech stack
+## Onde trabalho
 
-- **Front end:** React, TypeScript, JavaScript, Vite, Tailwind CSS, Material UI, HTML, CSS
-- **Mobile:** React Native, Expo, EAS
-- **Back end:** Python, Django, Django REST Framework, Node.js, Express
-- **Data:** PostgreSQL, Redis, Supabase, MySQL
-- **Tooling:** Git, Docker, GitHub Actions, Sentry, Vitest, Jest, Playwright, Pytest
+**Desenvolvedor full stack no [Grupo FRZ](https://frzgroup.com.br/)**
 
-## Background
+- **[zTeams](https://zteams.com.br/)**: servidor, site e aplicativo. [App Store](https://apps.apple.com/br/app/zteams/id6822336415) · [Google Play](https://play.google.com/store/apps/details?id=br.com.zteams.app)
+- **[zSales CRM](https://zsales.com.br/)**: aplicativo para Android e iPhone. [App Store](https://apps.apple.com/br/app/zsales/id6822338190) · [Google Play](https://play.google.com/store/apps/details?id=br.com.zsales.app)
 
-- Full Stack Web Development program at Trybe
-- Computer Networks studies at EETEPA Vilhena Alves
+## Com o que trabalho
 
-Open to freelance projects and new opportunities. The fastest way to reach me is [WhatsApp](https://wa.me/5591984710999) or the [portfolio](https://danilodg.github.io/?lang=pt).
+**Telas:** React, TypeScript, Tailwind CSS, Vite<br>
+**Aplicativos:** React Native, Expo, Electron<br>
+**Servidor e dados:** Python, Django, Node.js, PostgreSQL, Supabase<br>
+**Testes e entrega:** Playwright, Vitest, Pytest, Docker, GitHub Actions
+
+Tem uma vaga ou um projeto? [Me chame no WhatsApp](https://wa.me/5591984710999).
